@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: monospace;
+    background-color: #222;
+}
+div{
+    display: flex;
+    justify-content: center;
+}
+
+#lamp-on{
+    display: none;
+    padding-right: 50px;
+}
+
+#lamp-off{
+    padding-left: 32px;
+}
+
+#btn{
+    cursor: pointer;
+    padding: 7px 7px;
+    background-color: rgb(156, 156, 156);
+    color: rgb(255, 255, 255);
+    border-color: rgb(254, 254, 254);
+    border-radius: 15px;
+}
